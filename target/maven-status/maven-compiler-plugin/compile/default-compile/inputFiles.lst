@@ -1,0 +1,14 @@
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\exception\ResourceNotFoundException.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\model\Student.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\config\OpenApiConfig.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\exception\DuplicateResourceException.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\controller\StudentController.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\StudentApiApplication.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\service\StudentService.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\response\ApiResponse.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\serviceImpl\StudentServiceImpl.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\config\DataSeeder.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\dto\StudentResponseDTO.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\repository\StudentRepository.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\exception\GlobalExceptionHandler.java
+C:\Users\g14ga\Downloads\student-api\student-api\src\main\java\com\example\studentapi\dto\StudentRequestDTO.java
